@@ -7,7 +7,7 @@
 ## How to get your Riot cookies:
 Có thể lấy từ **Chrome, Edge, Opera**,... nhưng không hoạt động với Firefox, bởi vì nó không hiển thị toàn bộ cookie của bạn nếu chúng quá dài.
 
-**Bước 1**, truy cập [account.riotgames.com](https://account.riotgames.com/) và đảm bảo bạn đã đăng nhập. Ngoài ra, hãy chắc chắn rằng bạn đã đánh dấu hãy nhớ tôi khi bạn đăng nhập, nếu không nó sẽ đăng nhập và bạn sẽ bị out khỏi bot sau 24h!
+**Bước 1**, truy cập [account.riotgames.com](https://account.riotgames.com/) và đảm bảo bạn đã đăng nhập. Ngoài ra, hãy chắc chắn rằng bạn đã đánh dấu hãy nhớ tôi khi bạn đăng nhập, nếu không bạn sẽ bị out khỏi bot sau 24h!
 
 **Bước 2**, mở một tab mới và truy cập link: [https://auth.riotgames.com/](https://auth.riotgames.com/)
 

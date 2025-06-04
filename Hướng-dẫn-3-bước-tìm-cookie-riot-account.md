@@ -4,7 +4,7 @@
 
 - Điều đó đang được nói, cookie của bạn vẫn có thể được sử dụng để đăng nhập vào tài khoản của bạn giống như mật khẩu của bạn, cả trong trò chơi và trên trang web, và theo một số cách, chúng không an toàn vì chúng bỏ qua 2FA.
 
-**##How to get your Riot cookies:**
+## How to get your Riot cookies:
 Có thể lấy từ **Chrome, Edge, Opera**,... nhưng không hoạt động với Firefox, bởi vì nó không hiển thị toàn bộ cookie của bạn nếu chúng quá dài.
 
 **Bước 1**, truy cập [account.riotgames.com](https://account.riotgames.com/) và đảm bảo bạn đã đăng nhập. Ngoài ra, hãy chắc chắn rằng bạn đã đánh dấu hãy nhớ tôi khi bạn đăng nhập, nếu không nó sẽ đăng nhập và bạn sẽ bị out khỏi bot sau 24h!

@@ -1,6 +1,6 @@
 - Nếu bạn muốn đăng nhập mà không gửi mật khẩu, vì bạn đăng nhập bằng Google/Facebook/Apple hoặc đơn giản là bạn không muốn mạo hiểm, bạn có thể đăng nhập bằng cookie của mình, vì đó là tất cả các bot cần tìm kiếm cửa hàng hàng ngày của bạn.
 
-- Cookies cũng sử dụng một luồng auth thay thế, vì vậy nếu /đăng nhập không hoạt động vì một số lý do, hãy thử xem nếu /cookie hoạt động thay thế.
+- Cookies cũng sử dụng một luồng auth thay thế, vì vậy nếu `/login` không hoạt động vì một số lý do, hãy thử xem nếu `/cookie` hoạt động thay thế.
 
 - Điều đó đang được nói, cookie của bạn vẫn có thể được sử dụng để đăng nhập vào tài khoản của bạn giống như mật khẩu của bạn, cả trong trò chơi và trên trang web, và theo một số cách, chúng không an toàn vì chúng bỏ qua 2FA.
 
@@ -17,4 +17,4 @@ Có thể lấy từ **Chrome, Edge, Opera**,... nhưng không hoạt động v�
 Trong cửa sổ mới xuất hiện, cuộn tất cả các đoạn xuống đoạn được gọi là `Request Headers` và tìm tiêu đề `cookie`.
 ![image](https://github.com/user-attachments/assets/146464e3-e03c-411a-8c80-e820b32b2ea3)
 
-Và đó là 3 bước tìm cookie của bạn, sau đó bạn có thể sử dụng chúng với lệnh /cookie.
+Và đó là 3 bước tìm cookie của bạn, sau đó bạn có thể sử dụng chúng với lệnh `/cookie`.
